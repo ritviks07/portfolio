@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ritvik — Projects & Internships" />
+  <title>Ritvik's Projects</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container px-4 px-lg-5">
+      <!-- Logo / Brand -->
+      <a class="navbar-brand" href="../index.html">
+        <span class="brand-mark">RS</span>
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="toggler-line"></span>
+        <span class="toggler-line"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects" class="projects-section section-pad" style="padding-top: 112px;">
+    <div class="container px-4 px-lg-5">
+
+      <!-- Section header -->
+      <div class="section-header reveal-up mb-5">
+        <span class="section-tag">02 — Projects</span>
+        <h2 class="section-title">Projects &amp;<br /><em>Internships.</em></h2>
+      </div>
+
+
+      <!-- Project Cards Grid -->
+      <div class="row g-5" id="projectsGrid">
+
+        <!-- Card 1 -->
+        <div class="col-md-6 col-xl-4 project-item" data-category="web">
+          <article class="project-card reveal-up" data-bs-toggle="modal" data-bs-target="#modalProject1" role="button"
+            tabindex="0" aria-label="View project: Vanta Dashboard">
+            <div class="project-card-inner">
+              <div class="project-meta">
+                <span class="project-type">Website</span>
+                <span class="project-year">2026</span>
+              </div>
+              <div class="project-thumb p1-thumb">
+                <i class="bi bi-cloud-check thumb-icon"></i>
+              </div>
+              <h3 class="project-title">Cloud Cost Optimizer</h3>
+              <p class="project-excerpt">A real-time analytics dashboard for cloud cost optimization, tracking usage,
+                spending trends, and anomaly detection with live data streams.</p>
+              <div class="project-stack">
+                <span>React</span><span>PostgreSql</span><span>Node</span><span>Express</span>
+              </div>
+              <div class="project-footer">
+                <span class="view-label">View Details <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-xl-4 project-item" data-category="internship">
+          <article class="project-card reveal-up delay-1" data-bs-toggle="modal" data-bs-target="#modalProject2"
+            role="button" tabindex="0" aria-label="View project: Stripe Internship">
+            <div class="project-card-inner">
+              <div class="project-meta">
+                <span class="project-type internship-badge">Internship</span>
+                <span class="project-year">2025</span>
+              </div>
+              <div class="project-thumb p2-thumb">
+                <i class="bi bi-credit-card-2-front thumb-icon"></i>
+              </div>
+              <h3 class="project-title">Full Stack Developer Intern</h3>
+              <p class="project-excerpt">Full Stack Developer Intern building dynamic web applications, responsive
+                interfaces and seamless data-driven
+                features.
+              </p>
+              <div class="project-stack">
+                <span>Html & Css</span><span>Bootstrap</span><span>Java
+                  Script</span><span>PHP</span><span>MySQL</span>
+              </div>
+              <div class="project-footer">
+                <span class="view-label">View Details <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-xl-4 project-item" data-category="mobile">
+          <article class="project-card reveal-up delay-2" data-bs-toggle="modal" data-bs-target="#modalProject3"
+            role="button" tabindex="0" aria-label="View project: Meridian App">
+            <div class="project-card-inner">
+              <div class="project-meta">
+                <span class="project-type">Website</span>
+                <span class="project-year">2025</span>
+              </div>
+              <div class="project-thumb p3-thumb">
+                <i class="bi bi-server thumb-icon"></i>
+              </div>
+              <h3 class="project-title">Centralized Log Analysis</h3>
+              <p class="project-excerpt">Centralized log analysis system for aggregating, monitoring, and visualizing
+                application logs, enabling real-time insights, and efficient troubleshooting across
+                distributed systems.</p>
+              <div class="project-stack">
+                <span>ELK</span><span>Docker</span><span>Ubuntu</span>
+              </div>
+              <div class="project-footer">
+                <span class="view-label">View Details <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-xl-4 project-item" data-category="oss">
+          <article class="project-card reveal-up" data-bs-toggle="modal" data-bs-target="#modalProject4" role="button"
+            tabindex="0" aria-label="View project: FormKit OSS">
+            <div class="project-card-inner">
+              <div class="project-meta">
+                <span class="project-type oss-badge">Open Source</span>
+                <span class="project-year">2026</span>
+              </div>
+              <div class="project-thumb p4-thumb">
+                <i class="bi bi-envelope thumb-icon"></i>
+              </div>
+              <h3 class="project-title">Email Crawler Tool</h3>
+              <p class="project-excerpt">Python-based email scraper tool for extracting and validating email addresses
+                from web sources.</p>
+              <div class="project-stack">
+                <span>Python</span><span>BeautifulSoup</span><span>Regex</span><span>Deque &
+                  Requests</span><span>urllib.parse</span>
+              </div>
+              <div class="project-footer">
+                <span class="view-label">View Details <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-6 col-xl-4 project-item" data-category="mobile">
+          <article class="project-card reveal-up delay-2" data-bs-toggle="modal" data-bs-target="#modalProject3"
+            role="button" tabindex="0" aria-label="View project: Meridian App">
+            <div class="project-card-inner">
+              <div class="project-meta">
+                <span class="project-type">Website</span>
+                <span class="project-year">2025</span>
+              </div>
+              <div class="project-thumb p5-thumb">
+                <i class="bi bi-box-seam thumb-icon"></i>
+              </div>
+              <h3 class="project-title">Inventory Management System</h3>
+              <p class="project-excerpt">Built an inventory management system during internship to track, manage, and
+                optimize stock levels, orders, and product data in real time.</p>
+              <div class="project-stack">
+                <span>Html & Css</span><span>JavaScript</span><span>Bootstrap</span><span>PHP</span><span>MySQL</span>
+              </div>
+              <div class="project-footer">
+                <span class="view-label">View Details <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+
+
+        <!-- ===================== PROJECT MODALS ===================== -->
+
+        <!-- Modal 1: Vanta Dashboard 
+        <div class="modal fade project-modal" id="modalProject1" tabindex="-1" aria-labelledby="modal1Label"
+          aria-hidden="true">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <div class="modal-thumb p1-thumb-sm" aria-hidden="true"><i class="bi bi-grid-3x3-gap"></i></div>
+                <div>
+                  <h5 class="modal-title" id="modal1Label">Vanta Dashboard</h5>
+                  <p class="modal-subtitle">Real-time SaaS Analytics · Web App · 2024</p>
+                </div>
+                <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+                  <i class="bi bi-x-lg"></i>
+                </button>
+              </div>
+              <div class="modal-body">
+                <h6>Overview</h6>
+                <p>Vanta Dashboard is an internal analytics platform built for SaaS companies to track core business
+                  metrics
+                  in real time. It provides live streams of ARR, MRR, churn rates, cohort retention analysis, and custom
+                  funnel visualizations — all in a fast, keyboard-navigable interface.</p>
+                <h6>My Role</h6>
+                <p>Led front-end architecture, designed the data visualization system using D3.js with React wrappers,
+                  and
+                  implemented the WebSocket layer for live data. Collaborated with 2 backend engineers and a PM.</p>
+                <h6>Key Achievements</h6>
+                <ul>
+                  <li>Reduced dashboard load time from 4.2s to 0.9s via code splitting and server-side rendering</li>
+                  <li>Built 14 reusable chart components used across 3 products</li>
+                  <li>Implemented WCAG 2.1 AA accessibility for all data visualizations</li>
+                </ul>
+                <div class="modal-stack mt-3">
+                  <span>React</span><span>TypeScript</span><span>D3.js</span><span>Node.js</span><span>Redis</span><span>AWS</span>
+                </div>
+              </div>
+              <div class="modal-footer">
+                <a href="#" class="btn btn-outline-accent"><i class="bi bi-github me-2"></i>GitHub</a>
+                <a href="#" class="btn btn-accent"><i class="bi bi-box-arrow-up-right me-2"></i>Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal 2: Stripe Internship 
+        <div class="modal fade project-modal" id="modalProject2" tabindex="-1" aria-labelledby="modal2Label"
+          aria-hidden="true">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <div class="modal-thumb p2-thumb-sm" aria-hidden="true"><i class="bi bi-credit-card-2-front"></i></div>
+                <div>
+                  <h5 class="modal-title" id="modal2Label">Stripe — Payments UX</h5>
+                  <p class="modal-subtitle">Engineering Internship · San Francisco · Summer 2023</p>
+                </div>
+                <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+                  <i class="bi bi-x-lg"></i>
+                </button>
+              </div>
+              <div class="modal-body">
+                <h6>About the Internship</h6>
+                <p>Joined Stripe's Dashboard team as a software engineering intern for 12 weeks. Worked on the payment
+                  flow
+                  redesign initiative, focusing on reducing friction in the checkout and dispute resolution flows used
+                  by
+                  millions of businesses worldwide.</p>
+                <h6>What I Built</h6>
+                <p>Redesigned the dispute filing flow — reducing the number of steps from 7 to 4 using a new multi-step
+                  wizard
+                  component. Also contributed to the shared component library and wrote E2E tests.</p>
+                <h6>Impact</h6>
+                <ul>
+                  <li>18% reduction in dispute flow drop-off rate (measured over 30 days post-launch)</li>
+                  <li>Contributed 12 PRs merged into production</li>
+                  <li>Component library additions used across 5 product areas</li>
+                  <li>Received return offer for full-time role</li>
+                </ul>
+                <div class="modal-stack mt-3">
+                  <span>TypeScript</span><span>React</span><span>Ruby on
+                    Rails</span><span>Jest</span><span>Playwright</span>
+                </div>
+              </div>
+              <div class="modal-footer">
+                <a href="#" class="btn btn-outline-accent"><i class="bi bi-linkedin me-2"></i>LinkedIn Post</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal 3: Meridian 
+        <div class="modal fade project-modal" id="modalProject3" tabindex="-1" aria-labelledby="modal3Label"
+          aria-hidden="true">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <div class="modal-thumb p3-thumb-sm" aria-hidden="true"><i class="bi bi-compass"></i></div>
+                <div>
+                  <h5 class="modal-title" id="modal3Label">Meridian — Travel Planner</h5>
+                  <p class="modal-subtitle">Mobile App · Cross-platform · 2023</p>
+                </div>
+                <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+                  <i class="bi bi-x-lg"></i>
+                </button>
+              </div>
+              <div class="modal-body">
+                <h6>Overview</h6>
+                <p>Meridian is a travel planning app built for real travelers — not tourists. It offers AI-generated
+                  itineraries, offline map support, collaborative trip boards, and local "insider" recommendations
+                  sourced
+                  from a curated community.</p>
+                <h6>Technical Highlights</h6>
+                <ul>
+                  <li>Offline-first architecture using SQLite + sync-on-connect pattern</li>
+                  <li>Custom map tile caching system for offline navigation</li>
+                  <li>AI itinerary generation using GPT-4 with budget/style constraints</li>
+                  <li>Real-time collaboration via Supabase Realtime</li>
+                </ul>
+                <h6>Traction</h6>
+                <p>800+ downloads in the first month post-launch. Featured in "Apps We Love" in the App Store in 3
+                  countries.
+                </p>
+                <div class="modal-stack mt-3">
+                  <span>React
+                    Native</span><span>Expo</span><span>FastAPI</span><span>PostgreSQL</span><span>Supabase</span>
+                </div>
+              </div>
+              <div class="modal-footer">
+                <a href="#" class="btn btn-outline-accent"><i class="bi bi-github me-2"></i>GitHub</a>
+                <a href="#" class="btn btn-accent"><i class="bi bi-phone me-2"></i>App Store</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal 4: FormKit 
+        <div class="modal fade project-modal" id="modalProject4" tabindex="-1" aria-labelledby="modal4Label"
+          aria-hidden="true">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <div class="modal-thumb p4-thumb-sm" aria-hidden="true"><i class="bi bi-code-slash"></i></div>
+                <div>
+                  <h5 class="modal-title" id="modal4Label">FormKit — React Library</h5>
+                  <p class="modal-subtitle">Open Source · npm Package · 2022–Present</p>
+                </div>
+                <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+                  <i class="bi bi-x-lg"></i>
+                </button>
+              </div>
+              <div class="modal-body">
+                <h6>Overview</h6>
+                <p>FormKit is a headless, fully accessible React form-building library. It decouples form logic from UI,
+                  allowing developers to bring their own component library while getting built-in validation, error
+                  handling,
+                  multi-step forms, and accessibility features for free.</p>
+                <h6>Why I Built It</h6>
+                <p>Frustrated by form libraries that either locked you into their UI or required massive boilerplate, I
+                  wanted
+                  something that worked at the logic level — a form "brain" without opinions about appearance.</p>
+                <h6>Stats</h6>
+                <ul>
+                  <li>2,100+ GitHub stars</li>
+                  <li>Used in production by 300+ projects</li>
+                  <li>18 contributors from 9 countries</li>
+                  <li>Weekly downloads: ~4,500</li>
+                </ul>
+                <div class="modal-stack mt-3">
+                  <span>React</span><span>TypeScript</span><span>Rollup</span><span>Vitest</span><span>Storybook</span>
+                </div>
+              </div>
+              <div class="modal-footer">
+                <a href="#" class="btn btn-outline-accent"><i class="bi bi-github me-2"></i>GitHub</a>
+                <a href="#" class="btn btn-accent"><i class="bi bi-box-arrow-up-right me-2"></i>Docs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="../assets/js/main.js"></script>
+</body>
+
+</html>
